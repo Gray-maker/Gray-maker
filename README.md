@@ -36,7 +36,7 @@ My interests bring together cybersecurity, software development, artificial inte
 
 <img src="section-04.svg" width="100%" alt="04 | The System Monitor" />
 
-<img src="system-monitor.svg" width="100%" alt="System status: Ivy Grace Gathoni, Computer Science, focused on cybersecurity, software, AI and forensics" />
+<img src="system-monitor.svg" width="100%" alt="System status: Ivy Grace Gathoni, Computer Science, focused on cybersecurity, software, AI and Digital forensics" />
 
 <img src="section-05.svg" width="100%" alt="05 | The Research Wing" />
 
@@ -62,7 +62,7 @@ When I'm not coding, you might find me:
 - 🕵️ Watching crime documentaries and learning about psychology.
 - 🌌 Exploring science, quantum physics and the universe.
 - 🕯️ Enjoying creative technology and ambitious ideas.
-- 🌶️ Eating spicy fries.
+- 🎬 Storyboarding.
 
 I appreciate projects that combine technical depth with imagination.
 
