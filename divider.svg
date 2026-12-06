@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="24" viewBox="0 0 800 24" role="presentation"><defs>
+<linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#B58A55" stop-opacity="0"/><stop offset=".5" stop-color="#E9B99B"/><stop offset="1" stop-color="#B58A55" stop-opacity="0"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#241722"/><stop offset="1" stop-color="#12111A"/></linearGradient>
+<linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#B58A55"/><stop offset=".5" stop-color="#9C3A5A"/><stop offset="1" stop-color="#59C3A5"/></linearGradient>
+</defs>
+<rect x="40" y="11.5" width="330" height="1" fill="url(#gold)"/><rect x="430" y="11.5" width="330" height="1" fill="url(#gold)"/>
+<path d="M400,4 L401.76,10.24 L408,12 L401.76,13.76 L400,20 L398.24,13.76 L392,12 L398.24,10.24 Z" fill="#E9B99B"/><path d="M380,9 L380.66,11.34 L383,12 L380.66,12.66 L380,15 L379.34,12.66 L377,12 L379.34,11.34 Z" fill="#B58A55"/><path d="M420,9 L420.66,11.34 L423,12 L420.66,12.66 L420,15 L419.34,12.66 L417,12 L419.34,11.34 Z" fill="#B58A55"/></svg>

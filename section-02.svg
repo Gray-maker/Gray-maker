@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="84" viewBox="0 0 800 84" role="img" aria-label="02 | CURRENT OPERATIONS"><defs>
+<linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#B58A55" stop-opacity="0"/><stop offset=".5" stop-color="#E9B99B"/><stop offset="1" stop-color="#B58A55" stop-opacity="0"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#241722"/><stop offset="1" stop-color="#12111A"/></linearGradient>
+<linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#B58A55"/><stop offset=".5" stop-color="#9C3A5A"/><stop offset="1" stop-color="#59C3A5"/></linearGradient>
+</defs>
+<rect width="800" height="84" fill="none"/>
+<text x="400" y="38" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" letter-spacing="6" fill="#E9B99B">CURRENT OPERATIONS</text>
+<text x="400" y="62" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="12" letter-spacing="2" fill="#59C3A5">// 02 · what I&#x27;m doing now</text>
+<rect x="60" y="74" width="680" height="1.5" fill="url(#gold)"/>
+<path d="M400,69 L401.32,73.68 L406,75 L401.32,76.32 L400,81 L398.68,76.32 L394,75 L398.68,73.68 Z" fill="#B58A55"/>
+</svg>

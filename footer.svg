@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="110" viewBox="0 0 800 110" role="img" aria-label="The archive is never complete. Ivy Grace"><defs>
+<linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#B58A55" stop-opacity="0"/><stop offset=".5" stop-color="#E9B99B"/><stop offset="1" stop-color="#B58A55" stop-opacity="0"/></linearGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#241722"/><stop offset="1" stop-color="#12111A"/></linearGradient>
+<linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#B58A55"/><stop offset=".5" stop-color="#9C3A5A"/><stop offset="1" stop-color="#59C3A5"/></linearGradient>
+</defs>
+<rect x="40" y="14.5" width="320" height="1" fill="url(#gold)"/><rect x="440" y="14.5" width="320" height="1" fill="url(#gold)"/><path d="M400,6 L401.98,13.02 L409,15 L401.98,16.98 L400,24 L398.02,16.98 L391,15 L398.02,13.02 Z" fill="#E9B99B"/>
+<text x="400" y="56" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="13" letter-spacing="5" fill="#B58A55">THE ARCHIVE IS NEVER COMPLETE.</text>
+<text x="400" y="92" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="24" fill="#E9B99B">— Ivy Grace</text></svg>
